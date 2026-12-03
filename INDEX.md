@@ -1,7 +1,7 @@
 # Rahm Operation - Claude-in-Chat Bundle Index
 
-Last updated: 2026-12-03T06:10:00+00:00
-Pipeline heartbeat: 2026-12-03T06:10:00+00:00
+Last updated: 2026-12-03T11:43:02+00:00
+Pipeline heartbeat: 2026-12-03T11:43:02+00:00
 Bundle commit: pending-sync; exact pushed SHA is written to claude_chat_sync_status.json
 
 ## Startup
@@ -29,9 +29,9 @@ Fetch this index first, then fetch Tier 1. Fetch Tier 2/3 only when the operator
 ## File checksums
 - AGENTS.md: sha256=bcf97568deed406fc1774dfe2b2c5a3d0108e21cad7ba98a616a95397da72152 bytes=102997
 - CLAUDE-CHAT.md: sha256=808380d8d0a380f49a333add2292875118bcd62bca062036baeebb86436370f4 bytes=4101
-- MANIFEST.md: sha256=06f3d9de799e04ec60358b8c826f49c3a17788c9a9bfd6853ee2a41bd6c6cc31 bytes=1551
+- MANIFEST.md: sha256=27b218d3ec89799f727bfdea9716a19d7a3fbe6fbeb125ff85dfa89b7fa48548 bytes=1551
 - VERIFICATION_DEFERRED.md: sha256=a0964e94b3168303de4607805c17be30f7eb31b1d335d1f130c4e5a01601f1c5 bytes=141483
-- current-state.md: sha256=035569c07f4bc422d3669adff90e241b60daeb94ebeb3f6f7276d72735a7eaa9 bytes=411227
+- current-state.md: sha256=459c5560b18abcf867b23f0d66d73e60c7e36f66ad40bbca98286a6bdf9dbbbf bytes=410910
 - dispatch-conventions.md: sha256=597a82528f51b403ef3487fadf905ecd719c93f5acc08db3f39a00944bebe24f bytes=14119
 - ds-storage-runbook.md: sha256=1725bb53e1760114b13c19518bfd1b5414925b8b766e0dedbe521a8604e47c6b bytes=12230
 - operator-decision-log.md: sha256=7b97655fb49392431a640c84f37fd90d4bfff97c6fb532ea48dfee4d8f3f6bd6 bytes=77941
