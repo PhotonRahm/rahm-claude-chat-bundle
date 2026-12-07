@@ -236,8 +236,10 @@ approval is a policy failure and must be repaired before the next decision.
 ## Reporting style
 
 - **2026-10-02 Eric directive:** Discord and Telegram are retired for all agents, reports,
-  alerts, readers, and watchdogs on this host. Send operator reports to Slack
-  operations (`channel:C0C5MER1EGG`). Never revive either transport as recovery or
+  alerts, readers, and watchdogs on this host. **2026-12-06 Eric directive:**
+  communicate with Eric only in Slack #general (`channel:C0C4T4Q3SMS`),
+  including reports, alerts and approval follow-ups. Slack operations
+  (`channel:C0C5MER1EGG`) is bot-only. Never revive either transport as recovery or
   fallback; Telegram phone control is also retired. Canonical policy and recovery:
   `OPENCLAW_SLACK_RECOVERY.md`, `config/discord-retired.json`, and
   `config/telegram-retired.json`. Instances: `task_49bc0f2dbc55` Telegram retirement and
