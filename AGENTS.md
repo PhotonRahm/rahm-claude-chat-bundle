@@ -34,6 +34,17 @@ This file defines operation-wide rules for any Codex session involving the Rahm 
 - Path: prediction market trading bots → algorithmic crypto trading at scale → digital business acquisition portfolio. Trading bots are the foundation, not the endgame.
 - Tax posture: All prediction market activity is "Other Income" on Schedule 1, Line 8z. Never gambling. Illinois taxes gross gambling winnings with no loss deduction; classification matters.
 
+## Eric's review and profit directive — 2026-12-07
+
+Eric sets policy. Prioritize live placing and profit over review overhead.
+Dot advises; her sign-off is not a prerequisite, and her HOLD is a finding to
+evaluate, not a veto. Rahm owns decisions within Eric's delegation. Proceed
+on routine work without waiting for Dot. Where an exact charter or execution
+gate actually requires independent review, use an eligible different-author
+reviewer; do not treat that as a requirement for Dot's personal approval.
+This does not change existing order authority or technical execution gates.
+Source: Eric, Slack #general `1796695437.750589`.
+
 ## Standing delegated live-approval authority
 
 Rahm has standing delegated authority from Eric to approve future Kalshi live
