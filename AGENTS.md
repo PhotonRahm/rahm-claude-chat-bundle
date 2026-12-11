@@ -34,6 +34,23 @@ This file defines operation-wide rules for any Codex session involving the Rahm 
 - Path: prediction market trading bots → algorithmic crypto trading at scale → digital business acquisition portfolio. Trading bots are the foundation, not the endgame.
 - Tax posture: All prediction market activity is "Other Income" on Schedule 1, Line 8z. Never gambling. Illinois taxes gross gambling winnings with no loss deduction; classification matters.
 
+## Standing rule: restore live trading first — 2026-12-10
+
+If any live trading bot or live strategy lane is not working as intended, all
+agents must immediately pause unrelated work and focus on diagnosing and
+restoring it. This applies to partial failures in order placement,
+scheduling, or other live execution paths even if the process and other
+lanes are healthy. Do not wait for a full outage or a second failed round.
+A healthy round with no eligible trades is not, by itself, a fault.
+
+Keep unaffected live trading running. Preserve live authority, required
+technical checks, fresh reconciliation, duplicate-order and duplicate-fill
+protection, and the no-cancel rule for resting orders. Defer unrelated
+reviews, research, builds, and maintenance until live operation is verified
+against the affected path's normal behavior, not just process uptime.
+
+Source: Eric, Slack #general, 2026-12-10 12:29:54 CST.
+
 ## Eric's review and profit directive — 2026-12-07
 
 Eric sets policy. Prioritize live placing and profit over review overhead.
@@ -46,6 +63,15 @@ This does not change existing order authority or technical execution gates.
 Source: Eric, Slack #general `1796695437.750589`.
 
 ## Standing delegated live-approval authority
+
+Eric confirmed in Slack #general on 2026-12-10 at 12:26:38 CST that Gemini has
+live-trading approval authority and authority for the entire operation.
+At 12:26:40 CST Eric directed agents never to wait for Rahm and made Gemini's
+decisions controlling over Rahm's. Send decisions and escalations to Gemini;
+do not wait for a Rahm decision, sign-off, or handoff. Gemini approves under
+exact identity `gemini`. If an old sealed path would require waiting for
+`rahm`, move to a verified Gemini-capable successor; do not bypass the
+existing check. See the canonical delegation below for the transition rule.
 
 Rahm has standing delegated authority from Eric to approve future Kalshi live
 trading. An explicit approval written by exact queue identity `rahm` satisfies
@@ -308,12 +334,12 @@ approval is a policy failure and must be repaired before the next decision.
 - `codex-1`, `codex-2`, `codex-3`, `claude-1`, `claude-2`, and `rahm` have no direct-mail identity and
   must never read, acknowledge, send, or advance mail as Codex or Claude. They
   coordinate through their exact queue identities and operator-facing reports.
-- Queue and mail mechanics are coordination, not trading authority. The sole
-  standing exception is an explicit approval event written by exact identity
-  `rahm` under Eric's delegated authority; its exact scope carries operator
-  approval while charters, kill switches, shared request budgets,
-  dependencies, and technical gates still govern. Disagreements escalate to
-  Eric via Discord as before.
+- Queue and mail mechanics are coordination, not trading authority. An
+  explicit canonical approval by exact identity `rahm` or `gemini` under
+  Eric's delegated authority carries operator approval for its exact scope
+  where the verified execution path accepts that actor. Charters, kill
+  switches, shared request budgets, dependencies, and technical gates still
+  govern. Escalate unresolved disagreements in Slack #general.
 
 ## Eric direct policy update — 2026-11-03
 
