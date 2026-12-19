@@ -1,13 +1,13 @@
 # Claude Chat Bundle Manifest
 
-generated_utc: 2026-12-19T12:10:00+00:00
-pipeline_heartbeat_utc: 2026-12-19T12:10:00+00:00
+generated_utc: 2026-12-19T18:10:00+00:00
+pipeline_heartbeat_utc: 2026-12-19T18:10:00+00:00
 
 - `AGENTS.md` | 105324 bytes | sha256=180a27916909e87302abc59ff217c98546771bab2db553c45dfbbff06edf3458 | tier=2 | Global Rahm operating rules and principles
 - `dispatch-conventions.md` | 14119 bytes | sha256=597a82528f51b403ef3487fadf905ecd719c93f5acc08db3f39a00944bebe24f | tier=2 | Dispatch vocabulary and reporting conventions
 - `strategies-glossary.md` | 22155 bytes | sha256=6c759a1bb28fec6be90188356a2c7a20534214b72e59c1dfe92778847e1ce2c2 | tier=3 | Active strategy glossary
 - `CLAUDE-CHAT.md` | 4101 bytes | sha256=808380d8d0a380f49a333add2292875118bcd62bca062036baeebb86436370f4 | tier=1 | Claude-in-chat startup contract
-- `current-state.md` | 412327 bytes | sha256=281e3c1948c76124f95e0c5e1ea20d0c2d880bbb9887b4465bc861b581dab7ee | tier=1 | Generated live operational state
+- `current-state.md` | 412574 bytes | sha256=b00975efcd26f2fb08785053b19272142c80d3fdb9bb0a79e2fe85cc9c0f37ea | tier=1 | Generated live operational state
 - `VERIFICATION_DEFERRED.md` | 141483 bytes | sha256=a0964e94b3168303de4607805c17be30f7eb31b1d335d1f130c4e5a01601f1c5 | tier=3 | Deferred verification triggers
 - `ds-storage-runbook.md` | 12230 bytes | sha256=1725bb53e1760114b13c19518bfd1b5414925b8b766e0dedbe521a8604e47c6b | tier=3 | Storage operations runbook
 - `storage-architecture.md` | 1057 bytes | sha256=01e1044a1caa5ef5a547113dbf4029d6ad341c3c97741cf5aa0121126ea96dbb | tier=3 | High-level storage architecture
